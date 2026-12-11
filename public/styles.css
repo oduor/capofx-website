@@ -28,6 +28,25 @@ html { scroll-padding-top: 80px; }
   white-space: nowrap;
 }
 
+@font-face {
+  font-family: "Inter";
+  src: url("assets/inter-variable.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+.hero-headline,
+.company-intro,
+.section-headline {
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+.company-intro,
+.section-headline {
+  font-size: clamp(1.75rem, 3.4vw, 3.25rem);
+}
+
 .hero-headline {
   font-size: clamp(2.75rem, 8.5vw, 8rem);
   line-height: .94;
@@ -86,14 +105,12 @@ html { scroll-padding-top: 80px; }
   max-width: 24ch;
   margin-top: 2rem;
   color: var(--ink);
-  font-size: clamp(2rem, 4.5vw, 4.75rem);
   font-weight: 500;
   line-height: 1.02;
 }
 
 #pricing .section-headline {
   max-width: 35ch;
-  font-size: clamp(1.625rem, 3.4vw, 3.25rem);
 }
 
 .pricing-accordion {
