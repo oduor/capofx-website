@@ -185,3 +185,7 @@ html { scroll-padding-top: 80px; }
   margin-top: .25rem;
   margin-bottom: 1.5rem;
 }
+
+.company-intro {
+  line-height: 1.3;
+}
